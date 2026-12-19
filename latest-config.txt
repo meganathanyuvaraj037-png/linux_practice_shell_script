@@ -1,0 +1,4 @@
+10 23 * * * /home/yuvarajnm/documents-test/dummyfile-create.sh >> /home/yuvarajnm/documents-test/create.log 2>&1
+#exporting logs to create.log file
+12 23 * * * /home/yuvarajnm/documents-test/delete_logs_plus29days.sh >> /home/yuvarajnm/documents-test/delete.log 2>&1
+#deleted logs in delete.log file

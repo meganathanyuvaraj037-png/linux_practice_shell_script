@@ -1,0 +1,15 @@
++ set -e
++ echo 'Do test before running delete command'
+Do test before running delete command
++ BACKUP_DIR=/home/yuvarajnm/documents-test/backups
++ find /home/yuvarajnm/documents-test/backups -type f -mtime +29 -print
+/home/yuvarajnm/documents-test/backups/old_logs_90.txt
+/home/yuvarajnm/documents-test/backups/old_logs_60.txt
+/home/yuvarajnm/documents-test/backups/old_logs_150.txt
+/home/yuvarajnm/documents-test/backups/old_logs_30.txt
+/home/yuvarajnm/documents-test/backups/old_logs_210.txt
+/home/yuvarajnm/documents-test/backups/old_logs_180.txt
+/home/yuvarajnm/documents-test/backups/old_logs_120.txt
++ find /home/yuvarajnm/documents-test/backups -type f -mtime +29 -exec rm -f '{}' ';'
++ echo 'Old files more than 29 days deleted'
+Old files more than 29 days deleted

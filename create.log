@@ -1,0 +1,94 @@
++ BACKUP_DIR=/home/yuvarajnm/documents-test/backups
++ mkdir -p /home/yuvarajnm/documents-test/backups
++ cd /home/yuvarajnm/documents-test/backups
++ for days in 6 9 12 15 30 60 90 120 150 180 210
++ filename=old_logs_6.txt
++ touch old_logs_6.txt
++ touch -d '6 days ago' old_logs_6.txt
++ chmod 644 old_logs_6.txt
+++ date
++ echo 'Mon Dec 14 11:10:01 PM IST 2026: created old_logs_6.txt - 6 days old'
+Mon Dec 14 11:10:01 PM IST 2026: created old_logs_6.txt - 6 days old
++ for days in 6 9 12 15 30 60 90 120 150 180 210
++ filename=old_logs_9.txt
++ touch old_logs_9.txt
++ touch -d '9 days ago' old_logs_9.txt
++ chmod 644 old_logs_9.txt
+++ date
++ echo 'Mon Dec 14 11:10:01 PM IST 2026: created old_logs_9.txt - 9 days old'
+Mon Dec 14 11:10:01 PM IST 2026: created old_logs_9.txt - 9 days old
++ for days in 6 9 12 15 30 60 90 120 150 180 210
++ filename=old_logs_12.txt
++ touch old_logs_12.txt
++ touch -d '12 days ago' old_logs_12.txt
++ chmod 644 old_logs_12.txt
+++ date
++ echo 'Mon Dec 14 11:10:01 PM IST 2026: created old_logs_12.txt - 12 days old'
+Mon Dec 14 11:10:01 PM IST 2026: created old_logs_12.txt - 12 days old
++ for days in 6 9 12 15 30 60 90 120 150 180 210
++ filename=old_logs_15.txt
++ touch old_logs_15.txt
++ touch -d '15 days ago' old_logs_15.txt
++ chmod 644 old_logs_15.txt
+++ date
++ echo 'Mon Dec 14 11:10:01 PM IST 2026: created old_logs_15.txt - 15 days old'
+Mon Dec 14 11:10:01 PM IST 2026: created old_logs_15.txt - 15 days old
++ for days in 6 9 12 15 30 60 90 120 150 180 210
++ filename=old_logs_30.txt
++ touch old_logs_30.txt
++ touch -d '30 days ago' old_logs_30.txt
++ chmod 644 old_logs_30.txt
+++ date
++ echo 'Mon Dec 14 11:10:01 PM IST 2026: created old_logs_30.txt - 30 days old'
+Mon Dec 14 11:10:01 PM IST 2026: created old_logs_30.txt - 30 days old
++ for days in 6 9 12 15 30 60 90 120 150 180 210
++ filename=old_logs_60.txt
++ touch old_logs_60.txt
++ touch -d '60 days ago' old_logs_60.txt
++ chmod 644 old_logs_60.txt
+++ date
++ echo 'Mon Dec 14 11:10:01 PM IST 2026: created old_logs_60.txt - 60 days old'
+Mon Dec 14 11:10:01 PM IST 2026: created old_logs_60.txt - 60 days old
++ for days in 6 9 12 15 30 60 90 120 150 180 210
++ filename=old_logs_90.txt
++ touch old_logs_90.txt
++ touch -d '90 days ago' old_logs_90.txt
++ chmod 644 old_logs_90.txt
+++ date
++ echo 'Mon Dec 14 11:10:01 PM IST 2026: created old_logs_90.txt - 90 days old'
+Mon Dec 14 11:10:01 PM IST 2026: created old_logs_90.txt - 90 days old
++ for days in 6 9 12 15 30 60 90 120 150 180 210
++ filename=old_logs_120.txt
++ touch old_logs_120.txt
++ touch -d '120 days ago' old_logs_120.txt
++ chmod 644 old_logs_120.txt
+++ date
++ echo 'Mon Dec 14 11:10:01 PM IST 2026: created old_logs_120.txt - 120 days old'
+Mon Dec 14 11:10:01 PM IST 2026: created old_logs_120.txt - 120 days old
++ for days in 6 9 12 15 30 60 90 120 150 180 210
++ filename=old_logs_150.txt
++ touch old_logs_150.txt
++ touch -d '150 days ago' old_logs_150.txt
++ chmod 644 old_logs_150.txt
+++ date
++ echo 'Mon Dec 14 11:10:01 PM IST 2026: created old_logs_150.txt - 150 days old'
+Mon Dec 14 11:10:01 PM IST 2026: created old_logs_150.txt - 150 days old
++ for days in 6 9 12 15 30 60 90 120 150 180 210
++ filename=old_logs_180.txt
++ touch old_logs_180.txt
++ touch -d '180 days ago' old_logs_180.txt
++ chmod 644 old_logs_180.txt
+++ date
++ echo 'Mon Dec 14 11:10:01 PM IST 2026: created old_logs_180.txt - 180 days old'
+Mon Dec 14 11:10:01 PM IST 2026: created old_logs_180.txt - 180 days old
++ for days in 6 9 12 15 30 60 90 120 150 180 210
++ filename=old_logs_210.txt
++ touch old_logs_210.txt
++ touch -d '210 days ago' old_logs_210.txt
++ chmod 644 old_logs_210.txt
+++ date
++ echo 'Mon Dec 14 11:10:01 PM IST 2026: created old_logs_210.txt - 210 days old'
+Mon Dec 14 11:10:01 PM IST 2026: created old_logs_210.txt - 210 days old
+++ date
++ echo 'Mon Dec 14 11:10:01 PM IST 2026: All dummy files were created to validate this'
+Mon Dec 14 11:10:01 PM IST 2026: All dummy files were created to validate this
